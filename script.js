@@ -5,13 +5,13 @@
 const ASSETS = {
   // Background image path (optional). Example: '../Assets/background.jpg'
   // Paste your background file path between the quotes below:
-  background: '../images/background.jpg', // <-- paste background path here
+  background: 'images/background.jpg', // <-- paste background path here
 
   // Stickers: list two sticker image paths you will add to the workspace.
   // Each entry should be a string with the relative path from index.html.
   stickers: [
-    '../images/blue-image.png', // <-- paste first sticker path here (e.g. '../Assets/hamster.png')
-    '../images/hamster-removebg-preview.png'  // <-- paste second sticker path here
+    'images/blue-image.png', // <-- paste first sticker path here (e.g. '../Assets/hamster.png')
+    'images/hamster-removebg-preview.png'  // <-- paste second sticker path here
   ]
 };
 
